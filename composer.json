@@ -1,0 +1,17 @@
+{
+    "name": "takud/news",
+    "description": "News project",
+    "version": "1.0.0",
+    "autoload": {
+        "psr-4": {
+            "Takud\\News\\": "src/"
+        }
+    },
+    "authors": [
+        {
+            "name": "Takudzwa Nakuwa",
+            "email": "takudzwaboots@gmail.com"
+        }
+    ],
+    "require": {}
+}
